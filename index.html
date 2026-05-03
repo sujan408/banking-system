@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Bank</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Bank</h1>
+
+<!-- Register -->
+<div id="register">
+    <h2>Create Account</h2>
+    <input id="rname" placeholder="Name"><br>
+    <input id="rphone" placeholder="Mobile"><br>
+    <input id="rpass" type="password" placeholder="Password"><br>
+    <button onclick="sendOTP()">Send OTP</button>
+    <input id="otpInput" placeholder="Enter OTP"><br>
+    <button onclick="verifyOTP()">Verify & Register</button>
+</div>
+
+<!-- Login -->
+<div id="login">
+    <h2>Login</h2>
+    <input id="lphone" placeholder="Mobile"><br>
+    <input id="lpass" type="password" placeholder="Password"><br>
+    <button onclick="login()">Login</button>
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard" style="display:none;">
+    <h2>Welcome <span id="userName"></span></h2>
+    <h3>Balance: ₹<span id="balance"></span></h3>
+
+    <h3>Deposit</h3>
+    <input id="depositAmount" type="number">
+    <button onclick="deposit()">Deposit</button>
+
+    <h3>Transfer</h3>
+    <input id="receiver" placeholder="Receiver Mobile"><br>
+    <input id="amount" type="number"><br>
+    <button onclick="transfer()">Send Money</button>
+
+    <br><br>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
